@@ -1,16 +1,15 @@
 import React from 'react'
-import './App.css'
-import { useState } from 'react'
+import Navbar from './components/Navbar'
+import Footer from './components/Footer'
+import Hero from './components/Hero'
+
 
 const App = () => {
-   const [a, setA] = useState(0)
-
   return (
     <div>
-     <h1>Count:{a}</h1>
-     <button onClick={() => setA(a+1)}>+</button>
-     <br /> 
-      <button onClick={() => setA(a-1)}>-</button>
+      <Navbar />
+      <Hero />
+      <Footer />
     </div>
   )
 }
